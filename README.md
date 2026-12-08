@@ -1,4 +1,8 @@
-# Sales Report System
+# sales-report-system
+
+NestJS service that builds daily sales reports, with MongoDB and RabbitMQ. A take-home assignment, 2024.
+
+`backend` · `NestJS` `MongoDB` `RabbitMQ` · [bok1c4.com](https://bok1c4.com/#work)
 
 This is a **NestJS** application designed to generate daily sales reports and integrate with **MongoDB** and **RabbitMQ**. The project is containerized with **Docker** and can be easily set up and run using **Docker Compose**.
 
